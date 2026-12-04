@@ -1,1 +1,60 @@
-
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ពិភពរឿង និទាន</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:#fff4d2;
+ background:linear-gradient(145deg,#100d09,#30200e,#100d09);
+ min-height:100vh;
+}
+header{
+ text-align:center;
+ padding:35px 15px;
+ background:linear-gradient(135deg,#3b260c,#100d09);
+ border-bottom:2px solid #c99a3b;
+}
+h1{color:#f5ca68;margin:0;font-size:30px}
+header p{color:#e8d5ad}
+nav{display:flex;justify-content:center;gap:20px;padding:15px}
+nav a{color:#f5ca68;text-decoration:none}
+main{max-width:900px;margin:auto;padding:20px}
+h2{color:#f5ca68;text-align:center}
+.search{width:100%;padding:13px;border-radius:10px;border:1px solid #c99a3b;background:#21180e;color:white}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;margin-top:20px}
+.book{background:#241b11;border:1px solid #8e692b;border-radius:12px;padding:15px;text-align:center}
+.cover{height:130px;background:linear-gradient(145deg,#80602b,#21160b);display:grid;place-items:center;font-size:38px;border-radius:8px}
+.book h3{font-size:17px;color:#f5ca68}
+.book p{font-size:13px;color:#dfd0b5}
+footer{text-align:center;padding:25px;color:#c9ad78}
+</style>
+</head>
+<body>
+<header>
+<h1>ពិភពរឿង និទាន</h1>
+<p>ពិភពនៃប្រលោមលោក និងការស្រមើស្រមៃ</p>
+</header>
+<nav>
+<a href="#">ទំព័រដើម</a>
+<a href="#novels">ប្រលោមលោក</a>
+<a href="#about">អំពីយើង</a>
+</nav>
+<main id="novels">
+<h2>📚 ប្រលោមលោក</h2>
+<input class="search" id="search" placeholder="ស្វែងរកចំណងជើងប្រលោមលោក...">
+<div class="books" id="books">
+<div class="book">
+<div class="cover">📖</div>
+<h3>សូមរង់ចាំប្រលោមលោកថ្មី</h3>
+<p>នឹងមានរឿងថ្មីៗនៅទីនេះឆាប់ៗនេះ</p>
+</div>
+</div>
+</main>
+<footer id="about">© 2026 ពិភពរឿង និទាន</footer>
+</body>
+</html>
