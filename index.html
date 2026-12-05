@@ -3,53 +3,376 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ពិភពរឿង និទាន</title>
+<title>ពិភពរឿងនិទានខ្មែរ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Moul&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- color:#fff3d2;
- background:linear-gradient(145deg,#160e08,#38200d,#100b08);
- min-height:100vh;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
-header{
- text-align:center;
- padding:45px 15px 30px;
- background:linear-gradient(#0008,#0008);
- border-bottom:1px solid #b78b42;
+
+body {
+    font-family: 'Battambang', sans-serif;
+    background: #fff5f6;
+    color: #49313b;
 }
-h1{color:#e9bd65;font-size:32px;margin:0 0 12px}
-header p{color:#f1dfbd}
-main{max-width:850px;margin:30px auto;padding:15px}
-.search{
- width:100%;padding:15px;border-radius:10px;
- border:1px solid #b78b42;background:#24170e;
- color:white;font-size:16px;
+
+header {
+    background: #fffaf7;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 2px solid #d6ad72;
 }
-.welcome{
- margin-top:25px;padding:25px;text-align:center;
- border:1px solid #b78b42;border-radius:14px;
- background:#24170ecc;
+
+.logo {
+    font-family: 'Moul', serif;
+    font-size: 25px;
+    color: #a85e73;
 }
-h2{color:#e9bd65}
-footer{text-align:center;padding:30px;color:#c9ae7d}
+
+header p {
+    color: #98717b;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    background: #a85e73;
+    color: white;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.hero {
+    margin: 25px auto;
+    padding: 55px 20px;
+    max-width: 1100px;
+    text-align: center;
+    border-radius: 25px;
+    background: linear-gradient(135deg,#f9e0e7,#fff8ed);
+    border: 1px solid #d9b47c;
+}
+
+.hero h1 {
+    font-family: 'Moul', serif;
+    color: #99536b;
+    font-size: 27px;
+    line-height: 1.8;
+}
+
+.hero p {
+    margin: 15px auto;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 11px 24px;
+    background: #a85e73;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 12px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.section-title {
+    font-family: 'Moul', serif;
+    color: #99536b;
+    text-align: center;
+    margin: 35px 0 20px;
+}
+
+.search-box {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d8b4bc;
+    border-radius: 25px;
+    font-family: inherit;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+    margin-bottom: 25px;
+}
+
+.category {
+    background: #f1dce2;
+    color: #80485a;
+    padding: 9px 16px;
+    border-radius: 22px;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.category.active {
+    background: #a85e73;
+    color: white;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+}
+
+.story {
+    background: white;
+    border: 1px solid #ead2d5;
+    border-radius: 17px;
+    padding: 20px;
+    box-shadow: 0 5px 15px #00000008;
+}
+
+.story h3 {
+    color: #a05a70;
+    margin: 12px 0;
+}
+
+.story p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.story-type {
+    color: #b18b48;
+    font-size: 12px;
+}
+
+.read-btn {
+    margin-top: 15px;
+    background: #a85e73;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+footer {
+    text-align: center;
+    background: #6d3e50;
+    color: white;
+    padding: 25px;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 21px;
+    }
+    .logo {
+        font-size: 20px;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>ពិភពរឿង និទាន</h1>
-<p>ពិភពនៃការអានប្រលោមលោកខ្មែរ</p>
+    <div class="logo">ពិភពរឿងនិទានខ្មែរ</div>
+    <p>អក្សរសាស្ត្រ • សិល្បៈ • វប្បធម៌ • មនោសញ្ចេតនា</p>
+
+    <nav>
+        <a href="#">ទំព័រដើម</a>
+        <a href="#stories">បណ្ណាល័យរឿង</a>
+        <a href="#vip">VIP</a>
+        <a href="#music">តន្ត្រីខ្មែរ</a>
+    </nav>
 </header>
-<main>
-<input class="search" type="search"
-placeholder="ស្វែងរកប្រលោមលោក...">
-<section class="welcome">
-<h2>សូមស្វាគមន៍មកកាន់ ពិភពរឿង និទាន</h2>
-<p>ទីនេះជាកន្លែងសម្រាប់អាន និងរីករាយជាមួយប្រលោមលោក។</p>
-<p>ប្រលោមលោកថ្មីៗនឹងត្រូវបានបន្ថែមនៅទីនេះ។</p>
+
+<section class="hero">
+    <h1>សូមស្វាគមន៍មកកាន់<br>ពិភពរឿងនិទានខ្មែរ</h1>
+
+    <p>
+        ស្វែងយល់ពីពិភពរឿងរ៉ាវដ៏សម្បូរបែប
+        រឿងស្នេហា រឿងប្រយុទ្ធ រឿងខ្មោច
+        និងរឿងព្រេងបុរាណខ្មែរ។
+    </p>
+
+    <a href="#stories" class="btn">ចាប់ផ្តើមអានរឿង</a>
 </section>
-</main>
-<footer>© 2026 ពិភពរឿង និទាន</footer>
+
+<div class="container" id="stories">
+
+    <h2 class="section-title">បណ្ណាល័យរឿងនិទាន</h2>
+
+    <input
+        type="text"
+        id="search"
+        class="search-box"
+        placeholder="🔍 ស្វែងរកចំណងជើងរឿង..."
+        oninput="showStories()"
+    >
+
+    <div class="categories">
+        <button class="category active" onclick="filter('ទាំងអស់',this)">ទាំងអស់</button>
+        <button class="category" onclick="filter('ស្នេហា',this)">រឿងស្នេហា</button>
+        <button class="category" onclick="filter('ប្រយុទ្ធ',this)">រឿងប្រយុទ្ធគ្នា</button>
+        <button class="category" onclick="filter('ខ្មោច',this)">រឿងខ្មោច</button>
+        <button class="category" onclick="filter('សម័យទំនើប',this)">រឿងសម័យទំនើប</button>
+        <button class="category" onclick="filter('ព្រេង',this)">រឿងព្រេងខ្មែរ</button>
+        <button class="category" onclick="filter('អប់រំ',this)">រឿងអប់រំ</button>
+    </div>
+
+    <div class="story-grid" id="storyGrid"></div>
+
+</div>
+
+<footer>
+    © 2026 ពិភពរឿងនិទានខ្មែរ
+    <br>
+    រក្សាសិទ្ធិគ្រប់យ៉ាង
+</footer>
+
+<script>
+
+const stories = [
+
+{
+title: "ស្នេហាក្រោមពន្លឺព្រះចន្ទ",
+type: "ស្នេហា",
+description: "រឿងស្នេហារវាងយុវជនពីរនាក់ ដែលបានជួបគ្នាក្រោមពន្លឺព្រះចន្ទ។"
+},
+
+{
+title: "អ្នកចម្បាំងនៃនគរបុរាណ",
+type: "ប្រយុទ្ធ",
+description: "ដំណើររឿងរបស់អ្នកចម្បាំងវ័យក្មេង ដែលត្រូវការពារនគររបស់ខ្លួន។"
+},
+
+{
+title: "ផ្ទះចាស់ក្បែរវាលស្រែ",
+type: "ខ្មោច",
+description: "អាថ៌កំបាំងដ៏គួរឱ្យខ្លាចនៅក្នុងផ្ទះចាស់មួយ ដែលគ្មានអ្នកណាហ៊ានចូល។"
+},
+
+{
+title: "សារសម្ងាត់ក្នុងទូរស័ព្ទ",
+type: "សម័យទំនើប",
+description: "យុវជនម្នាក់បានទទួលសារមួយ ដែលធ្វើឱ្យជីវិតរបស់គេផ្លាស់ប្តូរ។"
+},
+
+{
+title: "ព្រះនាងនិងផ្កាមាស",
+type: "ព្រេង",
+description: "រឿងព្រេងអំពីព្រះនាងដ៏ស្រស់ស្អាត និងការសាកល្បងនៃសេចក្តីក្លាហាន។"
+},
+
+{
+title: "កូនក្មេងចិត្តល្អ",
+type: "អប់រំ",
+description: "រឿងអប់រំអំពីការគោរព ការចែករំលែក និងការជួយអ្នកដទៃ។"
+}
+
+];
+
+let selected = "ទាំងអស់";
+
+function filter(type,button) {
+    selected = type;
+
+    document.querySelectorAll(".category").forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    showStories();
+}
+
+function showStories() {
+
+    const keyword = document
+        .getElementById("search")
+        .value.toLowerCase();
+
+    const grid = document.getElementById("storyGrid");
+
+    grid.innerHTML = "";
+
+    const results = stories.filter(story => {
+
+        const matchType =
+            selected === "ទាំងអស់" ||
+            story.type === selected;
+
+        const matchSearch =
+            story.title.toLowerCase().includes(keyword);
+
+        return matchType && matchSearch;
+
+    });
+
+    if(results.length === 0) {
+        grid.innerHTML = "<p>រកមិនឃើញរឿងដែលអ្នកស្វែងរកទេ។</p>";
+        return;
+    }
+
+    results.forEach(story => {
+
+        grid.innerHTML += `
+            <div class="story">
+
+                <span class="story-type">
+                    ${story.type}
+                </span>
+
+                <h3>${story.title}</h3>
+
+                <p>${story.description}</p>
+
+                <button
+                    class="read-btn"
+                    onclick="readStory('${story.title}')">
+                    អានបន្ថែម
+                </button>
+
+            </div>
+        `;
+
+    });
+
+}
+
+function readStory(title) {
+    alert("អ្នកបានជ្រើសរើស៖ " + title +
+    "\\nមុខងារអានរឿងពេញនឹងត្រូវបន្ថែមនៅជំហានបន្ទាប់។");
+}
+
+showStories();
+
+</script>
+
 </body>
 </html>
